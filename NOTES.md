@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-11-27T14:00:02.723Z
+Last updated: 2026-11-30T14:00:01.035Z
 
 ## Progress
 
-- add environment variable support
+- generate API reference documentation
